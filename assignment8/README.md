@@ -1,1 +1,1 @@
-
+For this assignment, I worked on coding problems where I had to find the mistakes in the code, explain what was wrong, and fix them. I corrected the errors in reading user input, using quotation marks for strings, and adding numbers that were stored as strings. On the Vowel Counter assignment, I asked the user to enter a sentence using getline so the program could read the entire sentence, including spaces. I used a loop to go through each character and count both uppercase and lowercase vowels. The program then displays the total number of vowels in the sentence.
