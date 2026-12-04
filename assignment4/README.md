@@ -1,1 +1,1 @@
-
+For this assignment, I created two different programs using for loops and do-while loops. On the Multiplication Table assignment, I asked the user to enter a whole number. I used a for loop to multiply the number entered by the user from 1 to 10 and display the results. On the Menu Choice Validation assignment, I asked the user to enter a number between 1 and 3. I used a do-while loop to keep asking the user to enter a number until they entered a valid choice. Once the user enters a valid number, the program displays the option they selected.
