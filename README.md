@@ -1,4 +1,1 @@
-# CSCI-271-Fall-2026
-Introduction to Programming.
- My name is Kunga Gurung. This is my practice repository for this course. 
-  For this assignment, I made a Hello World program that asks us for our name and then greets us by saying, “Nice to meet you, Kunga!” I wrote the code on GitHub, connected GitHub to Replit, and ran the program there.
+For this assignment, I created two different programs. On the Binary Search assignment, I asked the user to enter a number and used binary search to find its index in a sorted array. On the Vector Grade Tracker assignment, I asked the user how many grades they wanted to enter and used push_back to store each grade in a vector. The program then displays all the grades, the total number of grades, the average, and the highest grade.
