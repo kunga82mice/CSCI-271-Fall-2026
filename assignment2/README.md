@@ -1,0 +1,1 @@
+For this assignment, I created a program that asks the user to enter their name and age. I used string to store the name and int to store the age. I also used cin to get the information from the user and cout to display the information. After the user enters their name and age, the program prints a greeting using both values.
