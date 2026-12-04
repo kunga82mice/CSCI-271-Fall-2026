@@ -1,1 +1,1 @@
-
+For this assignment, I worked on coding problems where I had to find the mistakes in the code, explain what was wrong, and fix them. I corrected the errors in opening files, reading information from files, and writing information to files. I also worked on problems involving pointers, where I had to correct the errors in declaring pointers, assigning memory addresses, and passing pointers to functions. Through this assignment, I learned how to read and write information using files and how to access and change the value of a variable using pointers.
