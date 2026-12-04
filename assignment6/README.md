@@ -1,1 +1,1 @@
-
+For this assignment, I worked on coding problems where I had to find the mistakes in code, explain what was wrong, and fix them. I corrected the errors in passing arrays to functions, sorting numbers in ascending order, and searching for a specific number in an array.
