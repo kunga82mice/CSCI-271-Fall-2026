@@ -1,1 +1,1 @@
-
+For this assignment, I created two different programs. On the Binary Search assignment, I asked the user to enter a number and used binary search to find its index in a sorted array. On the Vector Grade Tracker assignment, I asked the user how many grades they wanted to enter and used push_back to store each grade in a vector. The program then displays all the grades, the total number of grades, the average, and the highest grade.
