@@ -1,1 +1,1 @@
-
+For this assignment, I created two different programs using if, else if, and else statement. On the temperature assignment I asked the user to enter the temperature in Fahrenheit. Based on the temperature entered by the user, the program determines whether it is Freezing, Cold, Mild, or Hot. On the Discount Eligibility assignment, I asked the user to enter their age and whether they are a member or not. I used and(&&) and or(||) operators to determine whether the user qualifies for a discount or not. 
